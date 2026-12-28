@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Audio files (share via Google Drive)
+data/raw_audio/*
+!data/raw_audio/.gitkeep
+*.wav
+*.mp3
+*.m4a
+
+# Model caches & outputs
+__pycache__/
+.ipynb_checkpoints/
+
