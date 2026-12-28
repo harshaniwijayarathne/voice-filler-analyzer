@@ -1,0 +1,7 @@
+openai-whisper
+librosa
+soundfile
+jiwer
+pandas
+numpy
+streamlit
